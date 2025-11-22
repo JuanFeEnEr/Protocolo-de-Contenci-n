@@ -1,0 +1,28 @@
+# Godot 4.x
+
+# Cache and temporary files
+.godot/imported/
+.godot/asset_cache/
+
+# Godot import files
+.import/
+
+# Export data
+.export/
+export.cfg
+export_presets.cfg
+
+# Android build
+/android/build/
+/android/.gradle/
+/android/.idea/
+/android/local.properties
+
+# System junk
+.DS_Store
+Thumbs.db
+
+# Mono / C#
+.mono/
+*.sln
+*.csproj
